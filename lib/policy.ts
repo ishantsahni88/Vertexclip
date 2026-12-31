@@ -1,0 +1,2 @@
+export const PRIVACY_POLICY_VERSION = '2026-12-27'
+export const TERMS_VERSION = '2026-12-27'
